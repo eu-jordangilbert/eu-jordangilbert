@@ -1,7 +1,7 @@
 <!--
   Renders on https://github.com/eu-jordangilbert. Rewritten 2026-11-10.
   Every line traces to the company site (ticketwavehq.com, lib/founder.ts), the
-  credentials as VerySEOly's credentials page words them, or the public repositories
+  credentials as Dacros's credentials page (dacros.com/credentials) words them, or the public repositories
   linked below. No figures that nothing on record backs, no em-dashes. The canonical
   page about Jordan is ticketwavehq.com/jordan; his other pages are under "Elsewhere".
 -->
@@ -22,9 +22,8 @@ I design, build and run the systems behind the company's brands, and I stay acco
 
 | Brand | What it does |
 |---|---|
-| **[VerySEOly](https://veryseoly.com)** | Digital: acquiring, converting and retaining customers, and the visual and media assets they judge a business by. |
+| **[Dacros](https://dacros.com)** (formerly VerySEOly) | Digital: websites and business systems, built and run, with search and website care. |
 | **[JorTech](https://www.jortech.co.uk)** | Technology support and maintenance for homes and small offices. |
-| **[Dacros](https://dacros.com)** | Technology support and maintenance for businesses. |
 | **[Custodiance](https://custodiance.com)** | Managed web and email infrastructure for regulated practices. A pilot. |
 | **[Fractional CTO](https://ticketwavehq.com/fractional-cto)** | Technical leadership on a monthly retainer, contracted with TicketWave HQ Ltd directly. |
 
@@ -65,4 +64,4 @@ Before founding the company, engineering and technical design roles at Mott MacD
 
 ### Elsewhere
 
-[veryseoly.com/jordan](https://veryseoly.com/jordan) · [jortech.co.uk/jordan](https://www.jortech.co.uk/jordan) · [dacros.com/jordan](https://dacros.com/jordan) · [citorah.com/author](https://citorah.com/author) · [custodiance.com/jordan](https://custodiance.com/jordan) · [@TicketWaveHQ](https://github.com/TicketWaveHQ)
+[dacros.com/jordan](https://dacros.com/jordan) · [jortech.co.uk/jordan](https://www.jortech.co.uk/jordan) · [citorah.com/author](https://citorah.com/author) · [custodiance.com/jordan](https://custodiance.com/jordan) · [@TicketWaveHQ](https://github.com/TicketWaveHQ)
