@@ -18,7 +18,7 @@ I design, build and run the systems behind the company's brands, and I stay acco
 
 ### The company
 
-[TicketWave HQ Ltd](https://ticketwavehq.com) is a UK company, Companies House [17143167](https://find-and-update.company-information.service.gov.uk/company/17143167), selling two kinds of work to businesses and homes: digital, and technology support and maintenance.
+[TicketWave HQ Ltd](https://dacros.com/about) is a UK company, Companies House [17143167](https://find-and-update.company-information.service.gov.uk/company/17143167), selling two kinds of work to businesses and homes: digital, and technology support and maintenance.
 
 | Brand | What it does |
 |---|---|
