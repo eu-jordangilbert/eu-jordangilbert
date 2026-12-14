@@ -24,7 +24,6 @@ I design, build and run the systems behind the company's brands, and I stay acco
 |---|---|
 | **[Dacros](https://dacros.com)** (formerly VerySEOly) | Digital: websites and business systems, built and run, with search and website care. |
 | **[JorTech](https://www.jortech.co.uk)** | Technology support and maintenance for homes and small offices. |
-| **[Custodiance](https://custodiance.com)** | Managed web and email infrastructure for regulated practices. A pilot. |
 | **[Fractional CTO](https://ticketwavehq.com/fractional-cto)** | Technical leadership on a monthly retainer, contracted with TicketWave HQ Ltd directly. |
 
 I also publish **[Citorah](https://citorah.com)**, city guides, and I am building **[Stubkin](https://stubkin.com)**, ticketing and online commerce under your own brand, coming soon.
@@ -64,4 +63,4 @@ Before founding the company, engineering and technical design roles at Mott MacD
 
 ### Elsewhere
 
-[dacros.com/jordan](https://dacros.com/jordan) · [jortech.co.uk/jordan](https://www.jortech.co.uk/jordan) · [citorah.com/author](https://citorah.com/author) · [custodiance.com/jordan](https://custodiance.com/jordan) · [@TicketWaveHQ](https://github.com/TicketWaveHQ)
+[dacros.com/jordan](https://dacros.com/jordan) · [jortech.co.uk/jordan](https://www.jortech.co.uk/jordan) · [citorah.com/author](https://citorah.com/author) · [@TicketWaveHQ](https://github.com/TicketWaveHQ)
