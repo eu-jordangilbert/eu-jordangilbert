@@ -4,6 +4,9 @@
   credentials as Dacros's credentials page (dacros.com/credentials) words them, or the public repositories
   linked below. No figures that nothing on record backs, no em-dashes. The canonical
   page about Jordan is ticketwavehq.com/jordan; his other pages are under "Elsewhere".
+  2026-12-29: the company section follows ticketwavehq.com as it reads today (lib/founder.ts,
+  lib/practices.ts): brand and technology, with JorVision beside Dacros; the company link is
+  back on ticketwavehq.com/about; JorVision's page about Jordan joins "Elsewhere".
 -->
 
 # Jordan Gilbert
@@ -18,15 +21,16 @@ I design, build and run the systems behind the company's brands, and I stay acco
 
 ### The company
 
-[TicketWave HQ Ltd](https://dacros.com/about) is a UK company, Companies House [17143167](https://find-and-update.company-information.service.gov.uk/company/17143167), selling two kinds of work to businesses and homes: digital, and technology support and maintenance.
+[TicketWave HQ Ltd](https://ticketwavehq.com/about) is a UK company, Companies House [17143167](https://find-and-update.company-information.service.gov.uk/company/17143167), selling two kinds of work to businesses and homes: brand and technology.
 
-| Brand | What it does |
+| Name | What it does |
 |---|---|
-| **[Dacros](https://dacros.com)** (formerly VerySEOly) | Digital: websites and business systems, built and run, with search and website care. |
-| **[JorTech](https://www.jortech.co.uk)** | Technology support and maintenance for homes and small offices. |
+| **[Dacros](https://dacros.com)** (formerly VerySEOly) | Brand: websites, search, and the marketing and business systems behind them, built and run for UK businesses. |
+| **[JorVision](https://www.jorvision.com)** | Brand: photography, video and graphic design. |
+| **[JorTech](https://www.jortech.co.uk)** | Technology: repairs and tech help for homes and small offices. |
 | **[Fractional CTO](https://ticketwavehq.com/fractional-cto)** | Technical leadership on a monthly retainer, contracted with TicketWave HQ Ltd directly. |
 
-I also publish **[Citorah](https://citorah.com)**, city guides, and I am building **[Stubkin](https://stubkin.com)**, ticketing and online commerce under your own brand, coming soon.
+I also publish **[Citorah](https://citorah.com)**, travel guides, and the company runs [its own directories and guides](https://ticketwavehq.com/practices/publishing). I am building **[Stubkin](https://stubkin.com)**, white-label ticketing on your own domain, coming soon.
 
 ### Open source
 
@@ -63,4 +67,4 @@ Before founding the company, engineering and technical design roles at Mott MacD
 
 ### Elsewhere
 
-[dacros.com/jordan](https://dacros.com/jordan) · [jortech.co.uk/jordan](https://www.jortech.co.uk/jordan) · [citorah.com/author](https://citorah.com/author) · [@TicketWaveHQ](https://github.com/TicketWaveHQ)
+[dacros.com/jordan](https://dacros.com/jordan) · [jortech.co.uk/jordan](https://www.jortech.co.uk/jordan) · [jorvision.com/about](https://www.jorvision.com/about) · [citorah.com/author](https://citorah.com/author) · [@TicketWaveHQ](https://github.com/TicketWaveHQ)
