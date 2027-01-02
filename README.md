@@ -7,6 +7,7 @@
   2026-12-29: the company section follows ticketwavehq.com as it reads today (lib/founder.ts,
   lib/practices.ts): brand and technology, with JorVision beside Dacros; the company link is
   back on ticketwavehq.com/about; JorVision's page about Jordan joins "Elsewhere".
+  2027-01-01: the free tools on JorTech and Dacros, and site-dead-ends.
 -->
 
 # Jordan Gilbert
@@ -32,12 +33,20 @@ I design, build and run the systems behind the company's brands, and I stay acco
 
 I also publish **[Citorah](https://citorah.com)**, travel guides, and the company runs [its own directories and guides](https://ticketwavehq.com/practices/publishing). I am building **[Stubkin](https://stubkin.com)**, white-label ticketing on your own domain, coming soon.
 
+### Free tools
+
+Free to use in the browser, with no account.
+
+- **[JorTech tools](https://www.jortech.co.uk/tools)**: for documents, pictures, video and everyday computer jobs.
+- **[Dacros tools](https://dacros.com/tools)**: for a small business's website, search and email.
+
 ### Open source
 
 Published by [TicketWave HQ](https://github.com/TicketWaveHQ), free to use, each with tests or a runnable check. Several began as code that runs the company's own sites and backups.
 
 **Websites**
 
+- **[site-dead-ends](https://github.com/TicketWaveHQ/site-dead-ends)**: finds what leads nowhere in a built site: dead links and menu anchors, redirect loops, pages nothing links to, and unused media.
 - **[static-csp](https://github.com/TicketWaveHQ/static-csp)**: a hashed Content-Security-Policy for any static build, failing the build on inline handlers and `javascript:` URLs.
 - **[next-export-strip-js](https://github.com/TicketWaveHQ/next-export-strip-js)**: removes the Next.js runtime from a static export when no page needs JavaScript, and refuses when one does.
 - **[pages-to-caddy](https://github.com/TicketWaveHQ/pages-to-caddy)**: Cloudflare Pages and Netlify `_headers` and `_redirects` as Caddyfile rules, refusing any rule it cannot translate exactly.
